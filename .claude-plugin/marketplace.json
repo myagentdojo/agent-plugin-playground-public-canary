@@ -1,0 +1,22 @@
+{
+  "name": "agent-plugin-playground",
+  "owner": {
+    "name": "My Agent Dojo"
+  },
+  "metadata": {
+    "description": "Marketplace for Agent Plugin Playground",
+    "version": "0.1.2"
+  },
+  "plugins": [
+    {
+      "name": "agent-plugin-playground",
+      "displayName": "Agent Plugin Playground",
+      "description": "Bun-powered Agent Attention approval gates in the native plugin playground",
+      "author": {
+        "name": "My Agent Dojo"
+      },
+      "source": "./plugin",
+      "defaultEnabled": false
+    }
+  ]
+}
