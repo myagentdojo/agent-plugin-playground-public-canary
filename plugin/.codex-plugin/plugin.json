@@ -1,0 +1,38 @@
+{
+  "name": "agent-plugin-playground",
+  "version": "0.1.0",
+  "description": "Bun-powered native plugin playground for one active experiment at a time",
+  "author": {
+    "name": "My Agent Dojo"
+  },
+  "repository": "https://github.com/myagentdojo/agent-plugin-playground",
+  "license": "MIT",
+  "keywords": [
+    "agent-plugin",
+    "bun"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/codex/hooks.json",
+  "interface": {
+    "displayName": "Agent Plugin Playground",
+    "shortDescription": "One active plugin experiment",
+    "longDescription": "Use a private playground to inspect native plugin declarations, run the capability tour, and prepare one experiment without claiming release qualification.",
+    "developerName": "My Agent Dojo",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Execute verified Bun code",
+      "Download Bun after approval",
+      "Write private runtime cache",
+      "Use network during repair",
+      "Inspect native plugin declarations",
+      "Prove lifecycle hook mechanics",
+      "Verify with a native subagent"
+    ],
+    "defaultPrompt": [
+      "Run the native plugin capability tour."
+    ],
+    "brandColor": "#3B5CCC",
+    "composerIcon": "./assets/composer-icon.svg",
+    "logo": "./assets/logo.svg"
+  }
+}
