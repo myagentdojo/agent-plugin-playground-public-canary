@@ -1,0 +1,20 @@
+{
+  "name": "agent-plugin-playground",
+  "interface": {
+    "displayName": "Agent Plugin Playground"
+  },
+  "plugins": [
+    {
+      "name": "agent-plugin-playground",
+      "source": {
+        "source": "local",
+        "path": "./plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
